@@ -35,8 +35,10 @@ jspm_packages/
 .env
 .env.test
 
+
 # Generated output
 main.js
+
 *.js.map
 
 # macOS related files
