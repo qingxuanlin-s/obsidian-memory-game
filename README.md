@@ -59,6 +59,7 @@ size: 5
 type: numbers
 timeLimit: 60
 ```
+注意：代码块样式为`schulte-table`
 
 #### 代码块参数说明
 
